@@ -1,0 +1,371 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: rgba(255, 255, 255, 0.904);
+}
+
+body {
+  background-color: #3a2141;
+}
+
+p {
+  color: rgba(255, 255, 255, 0.801);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.btnSecundario {
+  background-color: rgba(255, 255, 255, 0.075);
+  padding: 16px;
+  padding-top: -6px;
+  padding-bottom: -6px;
+  border-radius: 20px;
+  border: none;
+  width: 62px;
+}
+.btnSecundario:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.btnPrimario {
+  background: linear-gradient(130deg, #a003ff, #390cff);
+  padding: 20px 40px;
+  font-family: "Clash Display", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  border: none;
+  border-radius: 20px;
+}
+
+.containerFlex {
+  display: flex;
+  width: 1600px;
+  max-width: 90%;
+  margin: auto;
+  justify-content: space-between;
+  align-items: center;
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+button:hover {
+  transform: translateY(-4px);
+}
+
+/* BANNER INICIAL */
+
+#bannerInicial {
+  background-color: #3a2141;
+  height: 110vh;
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.containerInicial {
+  gap: 3%;
+}
+
+.containerInicialEsquerda {
+  width: 49%;
+}
+
+.containerInicialDireita {
+  width: 48%;
+}
+
+.logotipoWebHub {
+  width: 60px;
+  opacity: 0.7;
+  transition: all 0.3s;
+}
+
+.containerInicialEsquerda img:hover {
+  opacity: 1;
+}
+
+.containerInicialEsquerda h1 {
+  font-size: 7.1vw;
+}
+
+.containerInicialEsquerda h2 {
+  font-size: 1.4vw;
+  letter-spacing: 1.3vw;
+  font-weight: 400;
+  margin-top: -16px;
+}
+
+.containerInicialEsquerda p {
+  font-size: 18px;
+  padding: 28px 0px 36px;
+  line-height: 28px;
+}
+
+.containerInicialDireita iframe {
+  width: 100%;
+  aspect-ratio: 16/9;
+  border: none;
+  border-radius: 32px;
+}
+
+.containerInicialBotoes {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.botaoSeta img {
+  width: 20px;
+}
+
+/* CONTAINER BENEFÍCIOS */
+
+.beneficios {
+  padding: 0px 0px 120px;
+}
+
+.containerBeneficios {
+  flex-wrap: wrap;
+  gap: 2%;
+  justify-content: center;
+}
+
+.containerBeneficios h2 {
+  width: 100%;
+  font-size: 4.3vw;
+  margin-bottom: 60px;
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+/* CARDS */
+
+.cards {
+  width: 32%;
+  background: linear-gradient(
+    130deg,
+    rgba(255, 255, 255, 0.183),
+    rgba(255, 255, 255, 0.027)
+  );
+  padding: 28px 32px;
+  border-radius: 24px;
+  margin-bottom: 2%;
+  border: 2px solid rgba(255, 255, 255, 0.156);
+  border-right: 0;
+  border-bottom: 0;
+}
+
+.cards h3 {
+  font-size: 1.8vw;
+  margin-top: 24px;
+  font-weight: 500;
+  margin-top: -8px;
+}
+
+.iconeAnimado {
+  margin-left: auto;
+  width: max-content;
+}
+
+/* CONTAINER FAIXA */
+
+.faixa {
+  background: linear-gradient(130deg, #a003ff, #390cff);
+  padding: 40px 0px;
+}
+
+.containerFaixa {
+  flex-direction: column;
+  align-items: start;
+}
+
+.containerFaixa h2 {
+  font-size: 4.3vw;
+  margin-bottom: 16px;
+}
+
+/* CONTAINER APRENDIZADO */
+
+.aprendizado {
+  padding: 140px 30px 0px 0px;
+}
+
+.containerAprendizado {
+  align-items: start;
+  position: relative;
+  gap: 4%;
+}
+
+.containerAprendizadoEsquerda {
+  position: sticky;
+  top: 18vh;
+}
+
+.containerAprendizadoEsquerda h2 {
+  font-size: 4.3vw;
+}
+
+.containerAprendizadoEsquerda p {
+  padding: 20px 0px 40px;
+}
+
+.containerAprendizadoDireita .cards {
+  width: 100%;
+  margin-bottom: 40px;
+  margin-left: 40px;
+}
+
+.containerAprendizadoDireita .cards h3 {
+  padding-bottom: 4px;
+}
+
+.iconeAnimadoDegrade {
+  width: max-content;
+  margin-left: auto;
+  background: linear-gradient(130deg, #a003ff, #390cff);
+  padding: 12px;
+  border-radius: 12px;
+}
+
+/* RESPONSIVIDADE */
+
+@media screen and (max-width: 1140px) {
+  #bannerInicial {
+    height: auto;
+    /* manter padding apenas no topo para remover espaço inferior entre seções */
+    padding: 120px 0 0;
+    margin-bottom: 0;
+  }
+
+  .beneficios {
+    padding: 0px 20px 0px;
+    margin-left: 0px;
+  }
+
+  .containerFlex {
+    margin-top: 0px;
+    margin-bottom: 0;
+  }
+
+  .containerBeneficios {
+    /* centraliza o container em telas menores e limita largura para evitar desalinhamento */
+    margin: 0 auto;
+    width: 100%;
+    max-width: 100%;
+    padding: 80px 20px;
+    box-sizing: border-box; /* garante que padding não aumente largura e provoque overflow */
+    justify-content: space-between;
+  }
+
+  .containerBeneficios h2 {
+    font-size: 6.3vw;
+    margin-top: 0px;
+  }
+
+  .containerInicial {
+    flex-direction: column;
+  }
+  .containerInicialEsquerda,
+  .containerInicialDireita {
+    width: 100%;
+  }
+
+  .containerInicialEsquerda h1 {
+    font-size: 16vw;
+    padding-top: 20px;
+  }
+
+  .containerInicialEsquerda h2 {
+    font-size: 3vw;
+    letter-spacing: 3.2vw;
+  }
+
+  .containerInicialBotoes {
+    padding-bottom: 60px;
+  }
+
+  .containerBeneficios .cards {
+    width: 48%;
+    justify-content: space-between;
+    margin-bottom: 3%;
+  }
+
+  .containerAprendizadoEsquerda h2 {
+    font-size: 8vw;
+  }
+
+  .containerAprendizadoEsquerda {
+    position: relative;
+    top: auto;
+    padding-bottom: 60px;
+  }
+
+  .containerAprendizado {
+    flex-direction: column;
+    
+  }
+}
+
+@media screen and (max-width: 684px) {
+    .containerInicialEsquerda {
+        padding: 16px 0px 20px;
+        font-size: 16px;
+    }
+
+    .containerInicialEsquerda h2 {
+        margin: 0px;
+        font-size: 4vw;
+        letter-spacing: 2vw;
+    }
+
+    .botaoSeta {
+        display: none;
+    }
+
+    .btnPrimario {
+        width: 100%;
+    }
+
+    .containerBeneficios .cards {
+        width: 100%;
+        margin-bottom: 40px;
+    }
+
+    .containerBeneficios h2 {
+        font-size: 9vw;
+    }
+
+    .beneficios {
+        padding: 0px 0px 90px;
+        margin-top: 0px;
+    }
+
+    .cards h3 {
+        font-size: 5.6vw;
+    }
+
+    .aprendizado {
+        padding: 90px 0px;
+    }
+
+    .containerAprendizadoEsquerda h2 {
+        font-size: 9vw;
+    }
+
+    .containerAprendizadoEsquerda p {
+        padding: 16px 0px 20px;
+    }
+
+    .containerAprendizadoDireita .cards {
+        width: auto;
+        margin-right: auto;
+        margin-left: auto;
+    }
+}
